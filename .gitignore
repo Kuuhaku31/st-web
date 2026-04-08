@@ -1,0 +1,9 @@
+*.pdf
+
+*.code-workspace
+
+*.zip
+
+_*
+
+.$*
